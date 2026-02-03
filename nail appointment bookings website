@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Mo's Studio Nail Salon | Bookings</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#fff6fa;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#ff7aa8;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+h1,h2{
+    margin-bottom:10px;
+}
+
+section{
+    padding:40px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap:15px;
+}
+
+.card{
+    background:white;
+    padding:18px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+.price{
+    font-weight:bold;
+    color:#ff4f8a;
+}
+
+form{
+    display:grid;
+    gap:12px;
+    max-width:500px;
+}
+
+input, select, textarea{
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+button{
+    background:#ff7aa8;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff5e98;
+}
+
+.policy{
+    background:white;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#222;
+    color:white;
+    margin-top:40px;
+}
+</style>
+</head>
+
+
+<body>
+
+<header>
+    <h1>Mo's Studio Nail Salon</h1>
+    <p>Luxury nails • Clean finishes • Professional care 💅</p>
+    <p>📍 5 Rubin Crescent, Summerstrand | 📞 077 421 9014</p>
+</header>
+
+
+<!-- PRICE LIST -->
+<section>
+<h2>Price List</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Full Colour</h3>
+<p>Short – <span class="price">R150</span></p>
+<p>Medium – <span class="price">R180</span></p>
+<p>Long – <span class="price">R230</span></p>
+</div>
+
+<div class="card">
+<h3>Two Tone</h3>
+<p>Short – R170</p>
+<p>Medium – R200</p>
+<p>Long – R250</p>
+</div>
+
+<div class="card">
+<h3>French Nails</h3>
+<p>Short – R220</p>
+<p>Medium – R250</p>
+<p>Long – R300</p>
+</div>
+
+<div class="card">
+<h3>Treatments</h3>
+<p>Gel Overlay – R150</p>
+<p>Buff & Shine – R100</p>
+<p>Buff & Shine + Art – R150</p>
+</div>
+
+<div class="card">
+<h3>Pedicure</h3>
+<p>Gel on Natural – R150</p>
+<p>Acrylic – R170</p>
+<p>French – R200</p>
+</div>
+
+<div class="card">
+<h3>Extras</h3>
+<p>Nail Art – R10–R30</p>
+<p>Soak Off – R100</p>
+<p>Nail Repair – R30</p>
+<p>Chrome – R50</p>
+<p>3D Design – R20</p>
+<p>Colour Pigment – R40</p>
+<p>Special Shapes – R20</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- BOOKING FORM -->
+<section>
+<h2>Book Appointment</h2>
+
+<form id="bookingForm">
+<input type="text" placeholder="Full Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<input type="date" required>
+<input type="time" required>
+
+<select required>
+<option value="">Select Service</option>
+<option>Full Colour</option>
+<option>French Nails</option>
+<option>Two Tone</option>
+<option>Gel Overlay</option>
+<option>Pedicure</option>
+<option>Other</option>
+</select>
+
+<textarea placeholder="Design or special requests"></textarea>
+
+<button type="submit">Book via WhatsApp</button>
+</form>
+</section>
+
+
+<!-- BANKING DETAILS -->
+<section>
+<h2>Deposit Details (R100 required)</h2>
+
+<div class="card">
+<p><strong>Bank:</strong> First National Bank</p>
+<p><strong>Account Holder:</strong> RR Modibedi</p>
+<p><strong>Branch Code:</strong> 250655</p>
+<p><strong>Account Number:</strong> 63079146122</p>
+</div>
+</section>
+
+
+<!-- POLICIES -->
+<section>
+<h2>Salon Policies</h2>
+
+<div class="policy">
+<h3>Appointments & Scheduling</h3>
+<p>• Book at least 24 hours in advance<br>
+• R100 non-refundable deposit required<br>
+• 10-minute grace period only<br>
+• No walk-ins</p>
+</div>
+
+<div class="policy">
+<h3>Cancellations</h3>
+<p>• 24 hours notice required<br>
+• Late cancellations lose deposit</p>
+</div>
+
+<div class="policy">
+<h3>Design Requests</h3>
+<p>• Send inspiration pictures beforehand<br>
+• Complex designs may take longer</p>
+</div>
+
+<div class="policy">
+<h3>Nail Prep & Aftercare</h3>
+<p>• Arrive with clean nails unless soak-off booked<br>
+• Aftercare is client responsibility<br>
+• Damage repairs may cost extra</p>
+</div>
+
+<div class="policy">
+<h3>Hygiene & Safety</h3>
+<p>• All tools sanitized<br>
+• Infections may be refused service<br>
+• Masks may be required</p>
+</div>
+
+<div class="policy">
+<h3>Refunds & Redos</h3>
+<p>• No refunds after service<br>
+• Fixes within 48 hours for application issues only</p>
+</div>
+
+</section>
+
+
+<footer>
+© 2026 Mo's Studio Nail Salon | Instagram @mo.sstudio
+</footer>
+
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+const f = this.querySelectorAll("input, select, textarea");
+
+let msg =
+"Hi, I'd like to book an appointment:%0A" +
+"Name: " + f[0].value + "%0A" +
+"Phone: " + f[1].value + "%0A" +
+"Date: " + f[2].value + "%0A" +
+"Time: " + f[3].value + "%0A" +
+"Service: " + f[4].value + "%0A" +
+"Notes: " + f[5].value;
+
+window.open("https://wa.me/27774219014?text=" + msg);
+});
+</script>
+
+</body>
+</html>
